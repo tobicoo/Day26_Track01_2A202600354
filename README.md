@@ -1,9 +1,9 @@
-# Day 26 — 2A202600273 Phạm Việt Anh
+# Day 26 — 2A202600354 Bùi Minh Ngọc
 
 ## Thông tin học viên
 
-- Mã học viên: 2A202600273
-- Họ tên: Phạm Việt Anh
+- Mã học viên: 2A202600354
+- Họ tên: Bùi Minh Ngọc
 - Track: AI Product Strategy
 
 ## Kết quả cuối
@@ -14,4 +14,4 @@
 
 ## Nhóm Lab 2
 
-Xem `worksheet/02-product-comparison/group-members.md` — danh sách 2 thành viên nhóm (Phạm Việt Anh và Hoàng Đức Nghĩa).
+Xem `worksheet/02-product-comparison/group-members.md` — danh sách 2 thành viên nhóm (Bùi Minh Ngọc và Phạm Việt Anh).

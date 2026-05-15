@@ -17,8 +17,8 @@ File này khai báo 2 thành viên trong nhóm + phân công thực hiện.
 
 | # | Mã học viên | Họ tên đầy đủ | Phân công chính |
 |---|---|---|---|
-| 1 | 2A202600273 | Phạm Việt Anh | Phân tích |
-| 2 | 2A202600371 | Hoàng Đức Nghĩa | Phân tích |
+| 1 | 2A202600354 | Bùi Minh Ngọc | Phân tích |
+| 2 | 2A202600273 | Phạm Việt Anh | Phân tích |
 
 ---
 
@@ -36,8 +36,8 @@ So sánh khả năng tìm kiếm và tổng hợp thông tin của Gemini và Ch
 
 ## Phân chia screenshot
 
-- Sản phẩm A → Phạm Việt Anh
-- Sản phẩm B → Hoàng Đức Nghĩa
+- Sản phẩm A → Bùi Minh Ngọc
+- Sản phẩm B → Phạm Việt Anh
 
 ---
 

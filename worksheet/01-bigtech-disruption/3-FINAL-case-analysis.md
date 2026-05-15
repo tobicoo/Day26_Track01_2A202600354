@@ -19,7 +19,7 @@ Mục tiêu: trình bày phân tích cá nhân về case bạn tự chọn một
 
 - **Tên case (sản phẩm / công ty)**: Jasper AI
 - **Big tech AI tạo áp lực**: OpenAI ChatGPT
-- **Tác giả**: 2A202600273 — Phạm Việt Anh
+- **Tác giả**: 2A202600354 - Bùi Minh Ngọc
 - **Ngày phân tích**: 2026-05-14
 - **Phiên bản**: v1
 
